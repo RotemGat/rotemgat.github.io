@@ -2509,3 +2509,58 @@ body {
     font-size: clamp(2.25rem, 10.5vw, 3.4rem);
   }
 }
+
+/* Compact personal-page layout. */
+.home-page .featured .card-grid { grid-template-columns: minmax(0, 1fr); }
+.home-page .featured .project-card {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  align-items: start;
+  border: 0;
+  border-radius: 0;
+}
+.home-page .featured .card-art { height: auto; min-height: 125px; border-radius: 0; background: transparent; }
+.home-page .featured .card-art img { height: auto; padding: 0; object-fit: contain; }
+.home-page .featured .card-body { padding: 0 0 0 16px; }
+.home-page .featured .card-body h3 { font-size: 1.25rem; margin-bottom: 8px; }
+.home-page .featured .card-body p { font-size: 0.88rem; margin-bottom: 10px; }
+.home-page .featured .conference-badge { font-size: 0.6rem; padding: 5px 8px; }
+.site-footer { grid-template-columns: 1fr auto; }
+@media (max-width: 520px) {
+  .home-page .featured .project-card { grid-template-columns: 90px minmax(0, 1fr); }
+  .home-page .featured .card-art { height: 90px; }
+}
+.site-header { justify-content: flex-end; min-height: 64px; }
+body { background: var(--paper); }
+.home-page .hero h1 {
+  max-width: none;
+  font-size: clamp(2.6rem, 5.5vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+.home-page .eyebrow { margin-bottom: 20px; }
+.home-page .hero-main { grid-template-columns: minmax(0, 1fr) 190px; gap: 32px; }
+.home-page .hero-portrait { width: 180px; height: 180px; }
+.hero-side { padding-top: 12px; }
+.home-page .hero-about { padding: 24px 0 0; background: transparent; border-radius: 0; }
+.home-page .card-art { height: 160px; }
+.project-card, .talk-card { box-shadow: none; background: transparent; }
+.home-page .talk-card {
+  display: block;
+  padding: 16px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+}
+.home-page .talk-card + .talk-card { margin-top: 0; }
+.talk-content .talk-label { margin-bottom: 6px; }
+.home-page .talk-content h3 { margin-bottom: 0; font-size: 1.35rem; line-height: 1.3; }
+.home-page .talk-content .button-row { margin-top: 10px; }
+.inner-page .page-hero h1 { font-size: clamp(2.5rem, 6vw, 4rem); }
+.projects-page .gallery-item img { max-height: 190px; }
+@media (max-width: 800px) {
+  .home-page .hero-main { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .home-page .hero-portrait { width: 150px; height: 150px; }
+  .home-page .talk-card { padding: 16px 0; }
+  .projects-page .gallery-item img { max-height: 220px; }
+}
